@@ -15,6 +15,12 @@ import LoginButton from './componentes/LoginButton'
 import MegAlerta from './componentes/MegAlerta'
 import BotaoAzul from './componentes/BotaoAzul'
 import BotaoEstilizado from './componentes/BotaoEstilizado'
+import ExemploUseEffect from './componentes/ExemploUseEffect'
+import Timer from './componentes/timer'
+import ValorContexto from './componentes/ValorContexto'
+import ComponenteFilho from './componentes/ComponenteFilho'
+import contador from './componentes/contador'
+import DisplayWindowSize from './componentes/displaywindowSize'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -34,6 +40,10 @@ function App() {
     <MegAlerta mensagem="Olá"></MegAlerta>
     <BotaoAzul></BotaoAzul>
     <BotaoEstilizado></BotaoEstilizado>
+    <ExemploUseEffect></ExemploUseEffect>
+    <Timer></Timer>
+    
+    <DisplayWindowSize></DisplayWindowSize>
     </>
   )
 }
